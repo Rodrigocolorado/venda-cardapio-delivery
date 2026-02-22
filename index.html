@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cardápio Digital + Carrinho + WhatsApp | Para Delivery</title>
+  <meta name="description" content="Página de vendas para Cardápio Digital com Carrinho, Finalização e WhatsApp. Feito em React + TypeScript + Vite, design moderno e responsivo." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="logo-dot" aria-hidden="true"></div>
+        <span><b>Rodrigo Systems</b> · Sites para Delivery</span>
+      </div>
+      <nav class="nav">
+        <a href="#solucao">Solução</a>
+        <a href="#features">Recursos</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn sm ghost" href="#contato">Falar agora</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero" id="topo">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="pill">
+          <span class="pill-dot"></span>
+          Para empresas de delivery que querem vender mais
+        </div>
+
+        <h1>
+          Cardápio Digital com <span class="grad">Carrinho</span> e
+          <span class="grad">WhatsApp</span> — pronto para alavancar seu negócio
+        </h1>
+
+        <p class="lead">
+          Transforme seu menu em uma experiência moderna: categorias, produtos com fotos,
+          carrinho inteligente, observações por item, cálculo automático e envio do pedido no WhatsApp.
+          Visual rosa/magenta (estilo Anota AI) e 100% responsivo.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn" href="#planos">Ver planos</a>
+          <button class="btn ghost" id="btnWhatsHero">Pedir orçamento no WhatsApp</button>
+        </div>
+
+        <div class="trust">
+          <div class="trust-item">
+            <div class="trust-kpi">+ vendas</div>
+            <div class="trust-text">Melhor UX → mais pedidos</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-kpi">Mobile</div>
+            <div class="trust-text">Botão flutuante do carrinho</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-kpi">Rápido</div>
+            <div class="trust-text">Entrega com prazos claros</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mockup card -->
+      <div class="mock">
+        <div class="mock-card">
+          <div class="mock-top">
+            <div>
+              <div class="mock-title">Cardápio Digital</div>
+              <div class="mock-sub">Categorias · Promoções · Popular</div>
+            </div>
+            <div class="mock-badge">NOVO</div>
+          </div>
+
+          <div class="mock-cats">
+            <span class="chip active">Hambúrgueres</span>
+            <span class="chip">Combos</span>
+            <span class="chip">Acompanhamentos</span>
+            <span class="chip">Bebidas</span>
+            <span class="chip">Sobremesas</span>
+          </div>
+
+          <div class="mock-items">
+            <div class="item">
+              <div class="thumb" aria-hidden="true"></div>
+              <div class="item-info">
+                <div class="item-row">
+                  <b>Smash da Casa</b>
+                  <span class="tag popular">Popular</span>
+                </div>
+                <div class="muted">Pão, smash 120g, cheddar, molho.</div>
+                <div class="item-row">
+                  <span class="price">R$ 29,90</span>
+                  <span class="btn-mini">Adicionar</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="item">
+              <div class="thumb t2" aria-hidden="true"></div>
+              <div class="item-info">
+                <div class="item-row">
+                  <b>Combo Duplo</b>
+                  <span class="tag off">-15%</span>
+                </div>
+                <div class="muted">2 burgers + batata + refri.</div>
+                <div class="item-row">
+                  <span class="price">R$ 54,90</span>
+                  <span class="btn-mini">Adicionar</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cartline">
+              <div>
+                <b>Carrinho</b>
+                <div class="muted">Subtotal + entrega + total</div>
+              </div>
+              <div class="total">Total: R$ 68,70</div>
+            </div>
+          </div>
+
+          <div class="mock-foot">
+            <div class="muted">Finalização com formulário + WhatsApp</div>
+            <div class="cta-mini">Enviar pedido</div>
+          </div>
+        </div>
+
+        <div class="glow" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Social proof strip -->
+  <section class="strip" id="solucao">
+    <div class="container strip-grid">
+      <div class="strip-card">
+        <b>Feito para Delivery</b>
+        <p>Menu organizado, rápido e focado em conversão.</p>
+      </div>
+      <div class="strip-card">
+        <b>Integração WhatsApp</b>
+        <p>Pedido formatado e enviado em 1 clique.</p>
+      </div>
+      <div class="strip-card">
+        <b>Visual moderno</b>
+        <p>Rosa/magenta com cara de app premium.</p>
+      </div>
+      <div class="strip-card">
+        <b>Responsivo</b>
+        <p>Perfeito no celular (onde vende mais).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>O que seu cliente recebe</h2>
+        <p>Um sistema completo com cara profissional para aumentar pedidos e reduzir atrito.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">📋</div>
+          <h3>Cardápio Digital</h3>
+          <ul class="list">
+            <li>Categorias (Hambúrgueres, Combos, Acompanhamentos...)</li>
+            <li>Itens com fotos, descrições e preços</li>
+            <li>Badges “Popular” e descontos em promoção</li>
+            <li>Filtro por categoria</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon">🛒</div>
+          <h3>Carrinho Inteligente</h3>
+          <ul class="list">
+            <li>Adicionar/remover itens</li>
+            <li>Ajustar quantidades</li>
+            <li>Observações personalizadas por item</li>
+            <li>Subtotal + taxa de entrega + total automático</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon">✅</div>
+          <h3>Finalização do Pedido</h3>
+          <ul class="list">
+            <li>Formulário de dados do cliente</li>
+            <li>Resumo completo do pedido</li>
+            <li>Envio do pedido via WhatsApp</li>
+            <li>Fluxo simples (menos abandono)</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid-2 mt">
+        <article class="card soft">
+          <h3>📱 Design Responsivo (mobile-first)</h3>
+          <p class="muted">
+            Layout adaptável para desktop e celular, com botão flutuante do carrinho no mobile e UI moderna.
+          </p>
+        </article>
+        <article class="card soft">
+          <h3>🎨 Visual estilo “Anota AI”</h3>
+          <p class="muted">
+            Paleta rosa/magenta com sombras suaves, glow e acabamento premium para transmitir confiança.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech -->
+  <section class="section alt" id="tech">
+    <div class="container">
+      <div class="section-head">
+        <h2>Tecnologias (stack profissional)</h2>
+        <p>Estrutura moderna, fácil de evoluir e com excelente performance.</p>
+      </div>
+
+      <div class="badges">
+        <span class="badge">React</span>
+        <span class="badge">TypeScript</span>
+        <span class="badge">Vite</span>
+        <span class="badge">Tailwind CSS</span>
+        <span class="badge">shadcn/ui</span>
+        <span class="badge">Hooks personalizados</span>
+      </div>
+
+      <div class="note">
+        <b>Importante:</b> você vende o serviço, e o cliente recebe o sistema pronto + treinamento rápido para usar.
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="processo">
+    <div class="container">
+      <div class="section-head">
+        <h2>Como funciona (sem enrolação)</h2>
+        <p>Um processo simples para entregar rápido e com qualidade.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="step">
+          <div class="step-n">1</div>
+          <div>
+            <b>Coleta de informações</b>
+            <p class="muted">Logo, cardápio, preços, taxa de entrega, horários e WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">2</div>
+          <div>
+            <b>Design e estrutura</b>
+            <p class="muted">Layout moderno rosa/magenta + categorias, produtos e promoções.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">3</div>
+          <div>
+            <b>Carrinho e finalização</b>
+            <p class="muted">Observações por item, cálculos automáticos e envio no WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-n">4</div>
+          <div>
+            <b>Publicação e suporte</b>
+            <p class="muted">Site no ar e ajustes finos para conversão.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section alt" id="planos">
+    <div class="container">
+      <div class="section-head">
+        <h2>Planos</h2>
+        <p>Escolha o pacote ideal para o nível do seu delivery.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price-card">
+          <div class="price-top">
+            <h3>Starter</h3>
+            <div class="price">R$ 497</div>
+            <div class="muted">Para começar rápido</div>
+          </div>
+          <ul class="list">
+            <li>Cardápio por categorias</li>
+            <li>Itens com foto/descrição/preço</li>
+            <li>WhatsApp com pedido formatado</li>
+            <li>Responsivo</li>
+          </ul>
+          <button class="btn block" data-plan="Starter">Quero esse</button>
+        </article>
+
+        <article class="price-card featured">
+          <div class="ribbon">Mais vendido</div>
+          <div class="price-top">
+            <h3>Pro</h3>
+            <div class="price">R$ 997</div>
+            <div class="muted">Mais conversão</div>
+          </div>
+          <ul class="list">
+            <li>Tudo do Starter</li>
+            <li>Carrinho completo (qtd + obs)</li>
+            <li>Subtotal/entrega/total automático</li>
+            <li>Badges (Popular / Promo)</li>
+          </ul>
+          <button class="btn block" data-plan="Pro">Quero esse</button>
+        </article>
+
+        <article class="price-card">
+          <div class="price-top">
+            <h3>Premium</h3>
+            <div class="price">R$ 1.997</div>
+            <div class="muted">Entrega “app-like”</div>
+          </div>
+          <ul class="list">
+            <li>Tudo do Pro</li>
+            <li>Personalização avançada do layout</li>
+            <li>Otimizações de performance</li>
+            <li>Suporte pós-publicação</li>
+          </ul>
+          <button class="btn block" data-plan="Premium">Quero esse</button>
+        </article>
+      </div>
+
+      <p class="small muted center">
+        * Valores exemplo. Ajuste livremente para sua estratégia.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Perguntas frequentes</h2>
+        <p>Respostas rápidas para fechar negócio sem dúvidas.</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Funciona no celular?</summary>
+          <p>Sim. O layout é mobile-first e inclui botão flutuante do carrinho no mobile.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>O pedido vai direto no WhatsApp?</summary>
+          <p>Sim. A finalização gera uma mensagem completa com itens, quantidades, observações e total.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Posso atualizar produtos e preços?</summary>
+          <p>Sim. Você pode entregar uma versão simples de atualização ou manter suporte mensal.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Qual o prazo de entrega?</summary>
+          <p>Depende do pacote e do envio do cardápio. Em geral, dá para entregar rápido quando o conteúdo está pronto.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="cta" id="contato">
+    <div class="container cta-inner">
+      <div>
+        <h2>Quer um cardápio que realmente venda?</h2>
+        <p class="lead">
+          Me chame no WhatsApp e diga: <b>“Quero meu cardápio com carrinho”</b>.
+          Eu te respondo com o melhor plano e próximos passos.
+        </p>
+      </div>
+
+      <div class="cta-box">
+        <label class="label">Seu nome</label>
+        <input class="input" id="nome" placeholder="Ex.: Rodrigo" />
+        <label class="label">Nome do delivery</label>
+        <input class="input" id="negocio" placeholder="Ex.: Burger do Centro" />
+        <label class="label">Cidade</label>
+        <input class="input" id="cidade" placeholder="Ex.: Porto Alegre" />
+
+        <button class="btn block" id="btnWhatsForm">Enviar no WhatsApp</button>
+        <div class="small muted">
+          Ao clicar, você será redirecionado para o WhatsApp com a mensagem pronta.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <button class="float-whats" id="btnWhatsFloat" aria-label="Falar no WhatsApp">
+    <span>WhatsApp</span>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M19.11 17.53c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.34-.81-.72-1.36-1.6-1.52-1.87-.16-.27-.02-.42.12-.55.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.46h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.97 2.64 1.11 2.82c.14.18 1.91 2.92 4.63 4.1.65.28 1.16.45 1.56.58.66.21 1.26.18 1.74.11.53-.08 1.6-.65 1.83-1.28.23-.62.23-1.15.16-1.28-.07-.13-.25-.2-.52-.34zM16.02 27.9h-.01c-1.98 0-3.92-.53-5.61-1.52l-.4-.24-4.15 1.09 1.11-4.05-.26-.42A11.8 11.8 0 0 1 4.2 16c0-6.53 5.3-11.84 11.82-11.84 3.16 0 6.13 1.23 8.36 3.47A11.75 11.75 0 0 1 27.83 16c0 6.53-5.3 11.9-11.81 11.9zm10.07-22.03A14.06 14.06 0 0 0 16.02 1.9C8.2 1.9 1.84 8.2 1.84 16c0 2.5.66 4.94 1.9 7.08L1.7 30.1l7.2-1.89a14.1 14.1 0 0 0 7.12 1.92h.01c7.8 0 14.12-6.35 14.12-14.13 0-3.77-1.47-7.31-4.06-9.93z"/>
+    </svg>
+  </button>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <b>Rodrigo Systems</b>
+        <div class="muted small">Sites e sistemas para Delivery · Cardápio + Carrinho + WhatsApp</div>
+      </div>
+      <div class="muted small">© <span id="year"></span> Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
